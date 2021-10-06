@@ -5,3 +5,5 @@ Welcome to the RobinHood wiki!
 ### [User Story](./user-story)
 
 ### [Database Schema](./database-schema)
+
+### [Redux State Shape](./redux-state-shape)
