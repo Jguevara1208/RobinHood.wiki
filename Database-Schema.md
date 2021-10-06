@@ -57,3 +57,16 @@
 
 <br>
 <br>
+
+## Stocks
+| Column Name    	| Data Type   	| Details          	|
+|----------------	|-------------	|------------------	|
+| id             	| integer     	| primary key      	|
+| Name.         	| String(50)  	| foreign key        	|
+| symbol        	| string(10)  	| not null         	|
+| createdAt      	| datetime    	| not null         	|
+| updatedAt      	| datetime    	| not null         	|
+
+
+<br>
+<br>
