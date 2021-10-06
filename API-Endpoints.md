@@ -1,5 +1,5 @@
 # without sessionUser
-    ## route = '/'- splash page  
+  ## route = '/'- splash page  
 
     ## route = '/login' method=['GET', 'POST'] - log-in  
         updates sessionUser
