@@ -1,10 +1,8 @@
 # without sessionUser
-  ## route = '/'- splash page  
-
-    ## route = '/login' method=['GET', 'POST'] - log-in  
+- ## route = '/'- splash page  
+- ## route = '/login' method=['GET', 'POST'] - log-in  
         updates sessionUser
-
-    ## route = '/signup' method=['GET', 'POST'] - sign-up
+- ## route = '/signup' method=['GET', 'POST'] - sign-up
         updates sessionUser
 
 # with sessionUser
