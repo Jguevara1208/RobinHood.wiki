@@ -1,23 +1,24 @@
 # without sessionUser
-- ## route = '/'- splash page  
-- ## route = '/login' method=['GET', 'POST'] - log-in  
-        updates sessionUser
-- ## route = '/signup' method=['GET', 'POST'] - sign-up
-        updates sessionUser
+  - route = '/'- splash page  
+  - route = '/login' method=['GET', 'POST'] - log-in  
+    - updates sessionUser
+  - route = '/signup' method=['GET', 'POST'] - sign-up
+    - updates sessionUser
 
 # with sessionUser
-    ## route = '/'- portfolio
-       ### BP = '/users/'
-            endpoint = '/<int:id>/buying-power' methods=["PUT"]
-                updates sessionUser
+  - route = '/'- portfolio
 
-            endpoint = '/<int:id>/assets' methods=["GET", "POST", "PUT"]
-                updates user_assets
+    - BP = '/users/'
+      - endpoint = '/<int:id>/buying-power' methods=["PUT"]
+        - updates sessionUser
 
-            endpoint = '/<int:id>/lists' methods=["GET", "POST", "PUT"]
-                updates user_lists
+      - endpoint = '/<int:id>/assets' methods=["GET", "POST", "PUT"]
+        - updates user_assets
 
-        ### BP = '/stocks'
-            endpoint = '/'
-                updates all_stocks
+      - endpoint = '/<int:id>/lists' methods=["GET", "POST", "PUT"]
+        - updates user_lists
+
+   - BP = '/stocks'
+     - endpoint = '/'
+       - updates all_stocks
             
