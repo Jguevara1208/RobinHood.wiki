@@ -1,11 +1,11 @@
 ```javascript
-const sessionUser =  {id: 1, first_name: '', last_name: '', email: '', buying_power: 9786.00}
+const sessionUser =  {id: 1, firstName: '', lastName: '', email: '', buyingPower: 9786.00}
 
 const userAssets = { "AAPL": { id: 1, shares: 100, average: 100.00 },}
 
-const userLists = { 1: {list_name: '', symbols: ['aapl', 'tsla', 'ms']},}
+const userLists = { 1: {listName: '', symbols: ['aapl', 'tsla', 'ms']},}
 
-const currentStories = [{link: '', publish_date: '', publisher: '', photo_url: '', title: '', description: ''},]
+const currentStories = [{link: '', publishDate: '', publisher: '', photoUrl: '', title: '', description: ''},]
 
 const watchlistStocks = {"aapl" : {api_data}, "tsla" : {api_data},}
 
