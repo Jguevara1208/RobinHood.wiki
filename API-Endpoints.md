@@ -15,7 +15,8 @@
       - endpoint = '/<int:id>/assets' methods=["GET", "POST", "PATCH"]
         - updates user_assets
 
-      - endpoint = '/<int:id>/lists' methods=["GET", "POST", "PATCH"]
+      - endpoint = '/<int:id>/lists/<int:list_id>' methods=["POST", "PATCH", "DELETE"]
+      - endpoint = '/<int:id>/lists' methods=["GET", "POST", "DELETE"]
         - updates user_lists
 
    - BP = '/stocks'
