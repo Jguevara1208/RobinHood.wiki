@@ -9,13 +9,13 @@
   - route = '/'- portfolio
 
     - BP = '/users/'
-      - endpoint = '/<int:id>/buying-power' methods=["PUT"]
+      - endpoint = '/<int:id>/buying-power' methods=["PATCH"]
         - updates sessionUser
 
-      - endpoint = '/<int:id>/assets' methods=["GET", "POST", "PUT"]
+      - endpoint = '/<int:id>/assets' methods=["GET", "POST", "PATCH"]
         - updates user_assets
 
-      - endpoint = '/<int:id>/lists' methods=["GET", "POST", "PUT"]
+      - endpoint = '/<int:id>/lists' methods=["GET", "POST", "PATCH"]
         - updates user_lists
 
    - BP = '/stocks'
