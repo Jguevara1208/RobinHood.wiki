@@ -10,7 +10,7 @@ state: {
 
   watchlistStocks: { "AAPL" : { api_data }, "TSL" : { api_data }, },
 
-  allStocks: [ { ticker: '', name: '' }, ],
+  allStocks: [ { symbol: '', name: '' }, ],
 
   currentStock: { api_data },
 }
