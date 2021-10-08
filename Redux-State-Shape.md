@@ -2,7 +2,7 @@
 state: {
   sessionUser:  { id: 1, firstName: '', lastName: '', email: '', buyingPower: 9786.00 },
 
-  userAssets: { "AAPL": { id: 1, shares: 100, average: 100.00 }, },
+  userAssets: { "AAPL": { id: 1, symbol: 'AAPL', shares: 100, average: 100.00 }, },
 
   userLists: { 1: {listName: '', symbols: [ 'AAPL', 'TSLA', 'MS' ] },},
 
